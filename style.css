@@ -7,64 +7,59 @@
 
 /* Base */
 body {
-/
-    /* background-color: var(--color-primary-light); */
-    color: var(--color-primary-dark);
-    /* margin: 0; */
-    /* padding: 0; */
+    / color: var(--color-primary-dark);
+    font-family: 'Poppins', sans-serif;
 }
-/* h1 {
-    color: #0a0c87;
-    font-size: 2.5em;
-    text-align: center;
-} */
- /* p {
-    color: #465929;
-    font-size: 1.2em;
-    line-height: 1.5;
-    text-align: justify;
-} */
- /* button */
+
+ul {
+    list-style-type: none;
+}
+
 .button {
     background-color: var(--color-brand);
     color: var(--color-primary-light);
-    /* padding: 10px 20px; */
     border: 2px solid var(--color-brand);
     border-radius: 8px;
     cursor: pointer;
 }
+
 .button:hover {
     background-color: transparent;
     color: var(--color-brand-dark);
 }
+
 /* link */
 .link {
     color: var(--color-primary-light);
-    /* text-decoration: none; */
+    text-decoration: none;
 }
+
 .link:hover {
-    /* text-decoration: underline; */
     color: var(--color-brand);
 }
 
 /* hero section */
 .hero-title {
     color: var(--color-primary-light);
-    /* font-size: 2.5em;
-    text-align: center; */
+    text-align: center;
+    /* text-transform: lowercase; */
 }
+
 .hero-title .accent {
-    color: var(--color-brand); 
+    color: var(--color-brand);
 }
+
 /* advantages section */
 .advantages-list {
-    /* list-style-type: disc; */
-    /* padding-left: 20px; */
     background-color: var(--color-brand);
     color: var(--color-primary-light);
 }
+
 .section-title .accent {
     color: var(--color-brand-dark);
-    /* font-size: 2em; */
-    /* text-align: center; */
+}
+
+/* traditions section */
+.traditions-text span {
+    text-transform: uppercase;
 }
