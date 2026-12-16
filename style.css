@@ -151,7 +151,6 @@ ul {
 }
 
 /* traditions section */
-
 .traditions-section{
     padding-top: 96px;
 }
@@ -160,23 +159,31 @@ ul {
     justify-content: space-between;
     gap: 40px;
 }
+
+.traditions-content {
+    max-width: 710px;
+}
+
 .tradition-title {
     margin-bottom: 42px;
 }
 
-.traditions-text span{
-
+.traditions-text .brand {
+    color: var(--color-brand-light);
+    font-weight: 600;
 }
+
+/* .traditions-text span{
+
+} */
 
 .traditions-text .uppercase {
     text-transform: uppercase;
     color: var(--color-brand-light);
 }
 
-
-.traditions-text .brand {
-    color: var(--color-brand-light);
-    font-weight: 600;
+.traditions-text:nth-child(2) {
+    max-width: 360px;
 }
 
 /* chefs section */
@@ -186,23 +193,32 @@ ul {
 
 .chef-title {
     margin-bottom: 16px;
-    font-size: 24px;
+    font-size: 40px;
     font-weight: 600;
 }
 
 /* formats section */
+
+.formats-list {
+    display: flex;
+    /* flex-wrap: wrap; */
+    gap: 20px;
+}
+
+.formats-item {
+    flex-basis: calc(100% - 40px) / 3; /* три элемента с промежутком в 20px */
+}
+
+.format-card {
+    padding: 24px;
+    border: 1px solid lightgray; /* удалить */
+    border-radius: 16px;
+}
+
 .formats-title {
     margin-bottom: 80px;
-    font-size: 24px;
-    font-weight: 600;
 }
 
-.formats-text {
-    font-size: 14px;
-    font-weight: 300;
-}
-
-/* format-title */
 .format-title {
     font-size: 24px;
     font-weight: 600;
@@ -212,6 +228,21 @@ ul {
     font-size: 14px;
     font-weight: 300;
 }
+
+
+
+/* format-title
+.format-title {
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.format-text {
+    font-size: 14px;
+    font-weight: 300;
+} */
+
+
 
 /* contacts section */
 .contact-title {
